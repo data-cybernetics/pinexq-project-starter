@@ -4,7 +4,7 @@
 # https://docs.astral.sh/uv/guides/integration/docker/
 
 FROM python:{{ default_python_version }}-slim AS procon-base
-COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
+COPY --from=ghcr.io/astral-sh/uv:latest@sha256:9a080616fc96583cc7014041433121eec66b0e00d255a25b4d9ba81397716fbb /uv /uvx /bin/
 
 ENV UV_CACHE_DIR=/root/.cache/uv/python \
     UV_COMPILE_BYTECODE=1
